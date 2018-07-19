@@ -47,8 +47,7 @@ Venetus B
 
 
 ## Venetus A
-![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vaimg.2017a:VA131RN_0303@0.1350,0.2241,0.4917,0.02891)
-urn:cite2:hmt:vaimg.2017a:VA131RN_0303@0.1350,0.2241,0.4917,0.02891
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA131RN_0303.tif&RGN=0.1332,0.2228,0.4947,0.02877&wID=5000&CVT=JPEG)
 -  *obelos* on line
 -  main scholion says [athetetai](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
 -  names Zenodotus, Aristophanes and Aristarchus (editorial debate)
