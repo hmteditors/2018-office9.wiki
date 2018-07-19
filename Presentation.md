@@ -33,11 +33,14 @@ Two full hours of the night have passed - They (say) that the majority of two ho
 -  each watch is 4 hours, 2 watches == 8 hours, a 3rd and final watch remains
 -  explaining text for reader 
 
-## Venetus B 
-![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_134v_135r@0.09617,0.3896,0.08898,0.03208)
-urn:cite2:hmt:vbbifolio.v1:vb_134v_135r@0.09617,0.3896,0.08898,0.03208
+---
 
--ωραι changed to [μοιραι](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_134v_135r@0.09617,0.3896,0.08898,0.03208)
+## Venetus B correction: ὧραι vs. μοῖραι
+Upsilon 1.1
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_129v_130r.tif&RGN=0.1633,0.4367,0.1077,0.03104&wID=5000&CVT=JPEG)
+
+Venetus B
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.09525,0.3858,0.09359,0.03728&wID=5000&CVT=JPEG)
 
 
 ---
