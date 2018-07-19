@@ -18,11 +18,9 @@
 
 ---
 
-Transcription / transcription ?
+Transcription / translation
 
 παρῆλθον τῆσ νυκτὸσ αἱ δύο πλήρεισ ὧραι- οἱ δὲ\ ὅτι τὸ πλέον τῶν δύο μοιρῶν τῆσ νυκτὸσ παρῆλθεν- αἰ δύο δὲ μοῖραι ὀκτώ εἰσῖ ὧραι- τούτων τὸ πλέον ὅ ἐστιν αἱ ἑπτὰ, παρῆλθεν- ἐσμὲν δὲ ἐν ὀγδόηι ὥραι- λείπονται δὲ τέσσαρεσ- τὸ δὲ ὅλον οὕτωσ παρῆλθεν ἡ πλείων ἥδη μοῖρα τῶν δύο τῆσ νυκτὸσ μοιρῶν- ἵνα λείπηται μέροσ τί τῶν δύο. καὶ τρίτη τελεία ⁑</p>
-
----
 
 Two full hours of the night have passed - They (say) that the majority of two hours of the night have passed - the two watches are eight hours. The greater part of these, which are the seven, have passed. We are in the eighth hour. Four are left. With respect to the whole, in such a way, of the two watches of the night, the larger watch has passed so that a portion of the two watches is left, and a full third watch.
 
