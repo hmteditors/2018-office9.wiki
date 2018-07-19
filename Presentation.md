@@ -6,7 +6,7 @@
 
 ## Context
 
--  *Iliad* 10.255: Odysseus addresses Diomedes
+-  *Iliad* 10.253: Odysseus addresses Diomedes
 -   MS page 129 verso
 -   [Scholion 6](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_129v_130r@0.1632,0.4396,0.1109,0.1993)
 
