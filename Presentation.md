@@ -29,8 +29,8 @@ Two full hours of the night have passed - They (say) that the majority of two ho
 ## Upsilon 1.1
 
 
--  two "watches" have passed (μοῖραι)
--  each watch is 4 hours, 2 watches == 8 hours
+-  two "watches"(μοῖραι) have passed 
+-  each watch is 4 hours, 2 watches == 8 hours, a 3rd and final watch remains
 -  explaining text for reader 
 
 (maybe compare B?)
