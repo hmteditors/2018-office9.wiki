@@ -45,14 +45,15 @@ Venetus B
 
 ---
 
-
 ## Venetus A
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA131RN_0303.tif&RGN=0.1332,0.2228,0.4947,0.02877&wID=5000&CVT=JPEG)
 -  *obelos* on line
 -  main scholion says [ἀθετεῖται](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
--  names Zenodotus, Aristophanes and Aristarchus (editorial debate)
-- Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very Homeric. 
-- Point Two:  not that it’s unhomeric in character, but that it’s unattested in Homer. 
+-  names Zenodotus and Aristophanes. (Aristarchus engaging editorial debate)
+- Justifications 
+ 1. Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very Homeric. 
+ 2. Point Two: use of genitive _τῶν δύο_ is unattested in Homer. 
+
 ---
 
 ## Conclusions 
