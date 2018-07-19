@@ -51,14 +51,15 @@ Venetus B
 -  main scholion says [ἀθετεῖται](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
 -  names Zenodotus and Aristophanes. (Aristarchus engaging editorial debate)
 - Justifications 
- 1. Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very Homeric. 
+ 1. Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very homeric. 
  2. Point Two: use of genitive _τῶν δύο_ is unattested in Homer. 
 
 ---
 
 ## Conclusions 
-- The Scholiasts of the Upsilon 1.1 and Venetus B manuscripts believe the main text are canonically valid.
-- Aristarchus does not believe that this specific line is very homeric, and thus should be removed. 
+- Comparing scholia with the same reference 
+- The Scholiasts of the Upsilon 1.1 and Venetus B manuscripts defend text.
+- Aristarchus does not believe that this specific line is homeric, and thus should be removed. 
 ---
 
 ## Next steps
