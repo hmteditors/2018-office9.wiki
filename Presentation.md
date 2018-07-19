@@ -54,14 +54,12 @@ Venetus B
 - Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very Homeric. 
 - Point Two:  not that it’s unhomeric in character, but that it’s unattested in Homer. 
 ---
-
-
-
-
 ---
 
-## Conclusions ??
-
+## Conclusions 
+- The Scholiasts of the Upsilon 1.1 and Venetus B manuscripts believe the main text are canonically valid.
+- Aristarchus does not believe that this specific line is very homeric, and thus should be removed. 
 ---
 
 ## Next steps
+- Further Evaluation of the Scholia of the Upsilon 1.1 and Venetus B manuscripts to determine if there exist other attempts to explain the text to the reader. 
