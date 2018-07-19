@@ -49,7 +49,7 @@ Venetus B
 ## Venetus A
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA131RN_0303.tif&RGN=0.1332,0.2228,0.4947,0.02877&wID=5000&CVT=JPEG)
 -  *obelos* on line
--  main scholion says [athetetai](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
+-  main scholion says [ἀθετeται](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
 -  names Zenodotus, Aristophanes and Aristarchus (editorial debate)
 - Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very homeric. 
 - Point Two: Grammatical Dual Forms when u can have a type of form), and not that it’s unhomeric in character, but that it’s unattested in homer. 
