@@ -36,6 +36,7 @@ Two full hours of the night have passed - They (say) that the majority of two ho
 (maybe compare B?)
 ![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_134v_135r@0.09617,0.3896,0.08898,0.03208)
 urn:cite2:hmt:vbbifolio.v1:vb_134v_135r@0.09617,0.3896,0.08898,0.03208
+-ωραι changed to [μοιραι](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_134v_135r@0.09617,0.3896,0.08898,0.03208)
 
 
 ---
