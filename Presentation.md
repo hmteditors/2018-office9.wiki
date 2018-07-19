@@ -41,8 +41,8 @@ Two full hours of the night have passed - They (say) that the majority of two ho
 
 
 ## Venetus A
-
-
+![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vaimg.2017a:VA131RN_0303@0.1350,0.2241,0.4917,0.02891)
+urn:cite2:hmt:vaimg.2017a:VA131RN_0303@0.1350,0.2241,0.4917,0.02891
 -  *obelos* on line
 -  main scholion says [athetetai](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
 -  names Zenodotus, Aristophanes and Aristarchus (editorial debate)
