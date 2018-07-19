@@ -61,4 +61,5 @@ Venetus B
 ---
 
 ## Next steps
-- Further Evaluation of the Scholia of the Upsilon 1.1 and Venetus B manuscripts to determine if there exist other attempts to explain the text to the reader. 
+- Further Evaluation of the Scholia of the Upsilon 1.1 and Venetus B manuscripts. 
+- Further Evaluation of the Scholia of the Venetus A manuscripts. 
