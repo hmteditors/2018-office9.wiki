@@ -46,7 +46,8 @@ Two full hours of the night have passed - They (say) that the majority of two ho
 -  *obelos* on line
 -  main scholion says [athetetai](http://www.homermultitext.org/hmt-digital/?urn=urn:cite2:hmt:va_dse.v1:il5923)
 -  names Zenodotus, Aristophanes and Aristarchus (editorial debate)
-
+- Point One: It is sufficient to say that the stars have passed, so the other aspect of the sentence is unnecessary. However, also identifying time using the stars as if one is an astronomer is not very homeric. 
+- Point Two: Grammatical Dual Forms when u can have a type of form), and not that it’s unhomeric in character, but that it’s unattested in homer. 
 ---
 
 
