@@ -1,0 +1,1 @@
+Compare Twins manuscripts, see if text between the quires is identical 
